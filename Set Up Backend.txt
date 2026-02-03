@@ -1,0 +1,4 @@
+cd C:\Users\Kaan\Desktop\PropYield
+set SERVICE_TOKEN=frontendPropYield123
+set GOOGLE_MAPS_API_KEY=AIzaSyBnWHKbeFFUwUHFNF-BV11lTPXVtV-O2Zs
+uvicorn app:app --reload --port 8010 --host 127.0.0.1
